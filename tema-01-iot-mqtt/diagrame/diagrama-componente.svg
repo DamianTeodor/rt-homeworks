@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="320" viewBox="0 0 900 320">
+  <rect width="900" height="320" fill="#fff"/>
+  <rect x="30" y="70" width="260" height="180" rx="12" fill="#eef6ff" stroke="#245"/>
+  <text x="160" y="95" text-anchor="middle" font-family="Arial" font-size="18" font-weight="bold">Device Simulator</text>
+  <rect x="55" y="125" width="210" height="45" rx="6" fill="#fff" stroke="#245"/>
+  <text x="160" y="153" text-anchor="middle" font-family="Arial" font-size="14">Task periodic (telemetrie)</text>
+  <rect x="55" y="180" width="210" height="45" rx="6" fill="#fff" stroke="#245"/>
+  <text x="160" y="208" text-anchor="middle" font-family="Arial" font-size="14">Task sporadic / aperiodic</text>
+  <circle cx="450" cy="160" r="55" fill="#fff3cd" stroke="#245"/>
+  <text x="450" y="155" text-anchor="middle" font-family="Arial" font-size="16" font-weight="bold">Broker</text>
+  <text x="450" y="175" text-anchor="middle" font-family="Arial" font-size="16">MQTT</text>
+  <rect x="610" y="70" width="260" height="180" rx="12" fill="#eef6ff" stroke="#245"/>
+  <text x="740" y="95" text-anchor="middle" font-family="Arial" font-size="18" font-weight="bold">Business Service</text>
+  <rect x="635" y="125" width="210" height="45" rx="6" fill="#fff" stroke="#245"/>
+  <text x="740" y="153" text-anchor="middle" font-family="Arial" font-size="14">Message Processor / Dashboard</text>
+  <rect x="635" y="180" width="210" height="45" rx="6" fill="#fff" stroke="#245"/>
+  <text x="740" y="208" text-anchor="middle" font-family="Arial" font-size="14">CSV Storage / Command Console</text>
+  <line x1="290" y1="150" x2="395" y2="150" stroke="#245" stroke-width="3" marker-end="url(#a)"/>
+  <line x1="505" y1="150" x2="610" y2="150" stroke="#245" stroke-width="3" marker-end="url(#a)"/>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#245"/></marker></defs>
+</svg>

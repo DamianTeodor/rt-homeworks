@@ -1,0 +1,29 @@
+sequenceDiagram
+    participant S as Sensor / Periodic Task
+    participant A as Sporadic Task
+    participant B as Broker MQTT
+    participant M as Message Processor
+    participant D as Dashboard
+    participant P as Aperiodic Task
+
+    S->>S: citeste temperatura
+    alt temperatura > prag
+        S->>A: pune AlarmEvent in coada
+        A->>A: verifica inter-arrival >= 5 s
+        A->>B: publish alarm
+        B-->>M: alarm message
+        M->>M: append alarm.csv
+        M->>D: incrementeaza alarme
+        M-->>B: afiseaza alarma
+    end
+
+    participant O as Operator
+    participant C as Command Console
+    O->>C: SET_INTERVAL 1000
+    C->>B: publish device/commands
+    B-->>P: comando MQTT
+    P->>P: executa SET_INTERVAL
+    P->>B: publish status OK
+    B-->>M: status message
+    M->>M: append status.csv
+    M-->>O: afiseaza confirmarea

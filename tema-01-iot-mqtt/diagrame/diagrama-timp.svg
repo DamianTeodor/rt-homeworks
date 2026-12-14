@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="380" viewBox="0 0 1000 380">
+  <rect width="1000" height="380" fill="#fff"/>
+  <g font-family="Arial" font-size="14">
+    <text x="40" y="40" font-weight="bold">Interval de 10 s</text>
+    <line x1="180" y1="70" x2="920" y2="70" stroke="#333" stroke-width="2"/>
+    <g fill="#245" stroke="#245">
+      <text x="40" y="75" font-weight="bold">Periodic (T=1 s)</text>
+      <circle cx="180" cy="70" r="5"/><circle cx="254" cy="70" r="5"/><circle cx="328" cy="70" r="5"/>
+      <circle cx="402" cy="70" r="5"/><circle cx="476" cy="70" r="5"/><circle cx="550" cy="70" r="5"/>
+      <circle cx="624" cy="70" r="5"/><circle cx="698" cy="70" r="5"/><circle cx="772" cy="70" r="5"/>
+      <circle cx="846" cy="70" r="5"/><circle cx="920" cy="70" r="5"/>
+    </g>
+    <text x="40" y="130" font-weight="bold">Sporadic (min 5 s)</text>
+    <circle cx="402" cy="125" r="8" fill="#28a745"/>
+    <text x="390" y="150" font-size="12">alarma acceptata</text>
+    <circle cx="476" cy="125" r="8" fill="#dc3545"/>
+    <text x="465" y="150" font-size="12">respinsa</text>
+    <circle cx="846" cy="125" r="8" fill="#28a745"/>
+    <text x="835" y="150" font-size="12">acceptata</text>
+    <text x="40" y="210" font-weight="bold">Aperiodic</text>
+    <rect x="328" y="190" width="148" height="30" fill="#d9edf7" stroke="#245"/>
+    <text x="402" y="210" text-anchor="middle" font-size="12">job SET_INTERVAL</text>
+    <g stroke="#999"><line x1="180" y1="280" x2="920" y2="280"/><g>
+      <line x1="180" y1="275" x2="180" y2="285"/><line x1="254" y1="275" x2="254" y2="285"/>
+      <line x1="328" y1="275" x2="328" y2="285"/><line x1="402" y1="275" x2="402" y2="285"/>
+      <line x1="476" y1="275" x2="476" y2="285"/><line x1="550" y1="275" x2="550" y2="285"/>
+      <line x1="624" y1="275" x2="624" y2="285"/><line x1="698" y1="275" x2="698" y2="285"/>
+      <line x1="772" y1="275" x2="772" y2="285"/><line x1="846" y1="275" x2="846" y2="285"/>
+      <line x1="920" y1="275" x2="920" y2="285"/>
+    </g></g>
+    <g text-anchor="middle"><text x="180" y="305">0</text><text x="254" y="305">1</text><text x="328" y="305">2</text>
+      <text x="402" y="305">3</text><text x="476" y="305">4</text><text x="550" y="305">5</text>
+      <text x="624" y="305">6</text><text x="698" y="305">7</text><text x="772" y="305">8</text>
+      <text x="846" y="305">9</text><text x="920" y="305">10 s</text></g>
+  </g>
+</svg>
